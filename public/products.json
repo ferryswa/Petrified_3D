@@ -19,6 +19,11 @@
    "id": "stools",
    "label": "Stools",
    "sort": 3
+  },
+  {
+   "id": "ornament",
+   "label": "Ornaments & Decor",
+   "sort": 4
   }
  ],
  "products": [
@@ -343,6 +348,26 @@
      "size": "Ø30 - 40 cm x 40 - 45 cm height"
     }
    ]
+  },
+  {
+   "id": "orn-04",
+   "category": "ornament",
+   "name": "Fossil Horse Figure",
+   "description": "A hand-carved rearing horse from a solid block of petrified wood, showing natural colour gradation along its form. A striking centrepiece for a console, shelf or entrance hall.",
+   "meta": {
+    "Material": "Petrified wood",
+    "Finish": "Glossy polish"
+   },
+   "photo": "/assets/photos/orn-04.jpg",
+   "spin": null,
+   "model": "/assets/models/orn-04.glb",
+   "ring_seed": 11,
+   "accent": false,
+   "sold_out": false,
+   "sort": 10,
+   "active": true,
+   "price_label": "Ask for Price",
+   "variants": []
   }
  ]
 }
